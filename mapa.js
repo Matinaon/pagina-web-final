@@ -19,7 +19,7 @@
   /* ---------- lugares del catálogo (coordenadas en metros desde el Obelisco) ---------- */
   const LUG = [
     {id:"iglesia-san-nicolas-de-bari", nombre:"Iglesia San Nicolás de Bari", hoy:"Obelisco", x:0, y:0, modelo:true, rot:0, alto:70, cerca:250, terreno:0,
-     hoyN:"Obelisco", hoyA:"1936", antesA:"1733–1931", per:[1733, 1931, 1936], tipoA:"iglesia", tipoH:"monumento", uso:"religioso", imgHoy:"i06-obelisco.jpg", imgAntes:"san-nicolas-trazo.png",
+     hoyN:"Obelisco", hoyA:"1936", antesA:"1733–1931", per:[1733, 1931, 1936], tipoA:"iglesia", tipoH:"monumento", uso:"religioso", imgHoy:"i06-obelisco-v2.jpg", imgAntes:"san-nicolas-trazo.png",
      txtHoy:"Levantado en la Plaza de la República, donde estaba la iglesia. Proyecto de Alberto Prebisch.",
      txtAntes:"En su torre se izó por primera vez la bandera en Buenos Aires (1812). Fue demolida en 1931 para las obras de la Diagonal Norte."},
     {id:"pabellon-argentino", nombre:"Pabellón Argentino", hoy:"Plaza San Martín", x:520, y:1010, modelo:true, rot:-0.529, alto:40, cerca:260, terreno:0,
